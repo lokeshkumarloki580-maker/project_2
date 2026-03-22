@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Login</title>
+    <style>
+        body {
+            margin: 0px;
+            min-height: 100vh;
+            background-image: url(https://t3.ftcdn.net/jpg/06/74/64/08/240_F_674640849_yudZp8yXIMXGsC8NRgi0Bo7DibU4aMDq.jpg);
+            background-size: cover;
+            background-position: center;
+        }
+
+        .container {
+
+            background: transparent;
+            background-attachment: fixed;
+            width: 30%;
+            border: 2px solid rgba(255, 255, 255, .2);
+            color: #fff;
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 10px;
+            margin: auto;
+            margin-top: 200px;
+            margin-bottom: 80px;
+            /* 👉 move to left */
+            padding: 30px 40px;
+            border: 5px solid white;
+        }
+
+        .container h2,
+        .form-user,
+        .form-name {
+            font-family: "serif";
+            text-align: center;
+        }
+
+        .btn-checkbox {
+            text-align: left;
+        }
+
+        .form-name,
+        .form-user,
+        .btn-checkbox {
+            margin-bottom: 25px;
+            text-align: center;
+
+        }
+
+        .btn-checkbox .container {
+            justify-content: space-between;
+            display: flex;
+            font-size: 14.5px;
+
+        }
+
+
+
+
+
+        .login-btn {
+            width: 100%;
+            padding: 10px;
+            background-color: white;
+            color: black;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .reg {
+            text-align: center;
+            padding: 10px;
+        }
+
+        a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .form-name input,
+        .form-user input {
+            padding: 10px;
+            width: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.3);
+            background: transparent;
+            color: #f1f0f0;
+        }
+
+        .form-name input::placeholder {
+            color: #fff;
+        }
+
+        .form-user input::placeholder {
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <form class="container">
+        <h2>Login</h2>
+        <div class="form-user">
+            <input type="email" placeholder="Enter Email" />
+        </div>
+        <div class="form-name">
+            <input type="password" placeholder="password">
+        </div>
+        <div class="btn-checkbox">
+            <input type="checkbox" id="trems" />
+            <label for="trems">Remeber me</label>
+            <a href="./">Forgot Password ?</a>
+        </div>
+        <button class="login-btn">Login</button>
+        <div class="reg">
+            Don't have account ?<a href="./register.html">Register Here</a>
+
+        </div>
+    </form>
+</body>
+
+</html>
